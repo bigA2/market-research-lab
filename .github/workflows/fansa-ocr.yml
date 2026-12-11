@@ -1,0 +1,12 @@
+name: fansa-ocr
+on: { push: { branches: [ocr/fansa-ocr-2026-12-11] }, workflow_dispatch: {} }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q rapidocr onnxruntime pillow numpy && sudo apt-get install -y -q fonts-liberation >/dev/null && sudo ln -sf /usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf /usr/share/fonts/arial.ttf
+      - working-directory: fansa-ocr
+        run: sed -i "s#'C:/Windows/Fonts/arial.ttf'#'/usr/share/fonts/arial.ttf'#" test_ocr.py && python test_ocr.py 2>&1 | grep -v INFO && python bench.py 2>&1 | grep -v INFO && nproc && lscpu | grep 'Model name'
