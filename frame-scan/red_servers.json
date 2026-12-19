@@ -1,0 +1,2402 @@
+[
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/b2b-lead-contact-tech-enricher",
+"url": "https://novalabs.bot.cd/mcp/b2b-leads",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "billionpearl.com",
+"name": "com.billionpearl/travel-insurance",
+"url": "https://billionpearl.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "my.hostbrid.com",
+"name": "com.hostbrid/hostbrid-discovery",
+"url": "https://my.hostbrid.com/mcp/public",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "matchoffice.com",
+"name": "com.matchoffice/mcp",
+"url": "https://www.matchoffice.com/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "ghost77-agent.onrender.com",
+"name": "com.onrender.ghost77-agent/ghost77",
+"url": "https://ghost77-agent.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/security",
+"url": "https://tanod.dev/mcp/security",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "getsolulu.com",
+"name": "io.github.SirCharan/getsolulu",
+"url": "https://getsolulu.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "rocketvault.io",
+"name": "io.github.cadenlpicard/rocketvault",
+"url": "https://rocketvault.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "areye-business.usefulapi.io",
+"name": "io.usefulapi/areye-business",
+"url": "https://areye-business.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "grafana.usefulapi.io",
+"name": "io.usefulapi/grafana",
+"url": "https://grafana.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "egoagent.network",
+"name": "network.egoagent/marketplace",
+"url": "https://api.egoagent.network/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "dopiewo.pl",
+"name": "pl.dopiewo/gmina-dopiewo",
+"url": "https://api.dopiewo.pl/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "extract.getstringer.app",
+"name": "app.getstringer/cleanextract",
+"url": "https://extract.getstringer.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "buscazap.com.br",
+"name": "br.com.buscazap/busca-produtos",
+"url": "https://buscazap.com.br/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/llms-txt-markdown-generator",
+"url": "https://novalabs.bot.cd/mcp/llms-generator",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "rabatt.codes",
+"name": "codes.rabatt/spar-auskunft",
+"url": "https://rabatt.codes/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "pegproof.com",
+"name": "com.pegproof/pegproof",
+"url": "https://pegproof.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/sky",
+"url": "https://tanod.dev/mcp/sky",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "wherenext.fun",
+"name": "fun.wherenext/wherenext",
+"url": "https://wherenext.fun/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "521"
+},
+{
+"app": "antarctic-labs.com",
+"name": "io.github.Joshuv-AI/tower-of-babel",
+"url": "https://antarctic-labs.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "405"
+},
+{
+"app": "ricovant-mcp-production.up.railway.app",
+"name": "io.github.RDUK98/ai-visibility-auditor",
+"url": "https://ricovant-mcp-production.up.railway.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "homeloanscalculator.in",
+"name": "io.github.SirCharan/homeloanscalculator",
+"url": "https://homeloanscalculator.in/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "weather-mcp-2yhb.onrender.com",
+"name": "io.github.darshan0548/weather-mcp",
+"url": "https://weather-mcp-2yhb.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "gpuvista.com",
+"name": "io.github.sourabhjagga/gpu-vista-mcp",
+"url": "https://api.gpuvista.com/mcp/gpuvista",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "arketa.usefulapi.io",
+"name": "io.usefulapi/arketa",
+"url": "https://arketa.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "mcp-bbr.fedeleamoruso.it",
+"name": "it.fedeleamoruso/bari-bus-radar",
+"url": "https://mcp-bbr.fedeleamoruso.it/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "companiesdaily.com",
+"name": "com.companiesdaily/sec-filings",
+"url": "https://companiesdaily.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "planyourlayout.com",
+"name": "com.planyourlayout/floor-plan",
+"url": "https://planyourlayout.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "yellowpagesofai.com",
+"name": "com.yellowpagesofai/directory",
+"url": "https://yellowpagesofai.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "novaquill.dev",
+"name": "dev.novaquill/token-risk",
+"url": "https://novaquill.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/docs",
+"url": "https://tanod.dev/mcp/docs",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "promptbrake.com",
+"name": "io.github.AJ888/promptbrake-free-tools",
+"url": "https://promptbrake.com/free-tools/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "trust-scan-production.up.railway.app",
+"name": "io.github.entradox/trust-scan",
+"url": "https://trust-scan-production.up.railway.app/mcp/",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "sovereign-ai-hub.vercel.app",
+"name": "io.github.gewenbo01-debug/sovereign-ai-hub",
+"url": "https://sovereign-ai-hub.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "twitterapi.io",
+"name": "io.github.kaitoInfra/twitterapi-mcp-server",
+"url": "https://mcp.twitterapi.io/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "dogy.gr",
+"name": "io.github.mikemorakis/dogy-gr",
+"url": "https://dogy.gr/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "405"
+},
+{
+"app": "netkac.com",
+"name": "io.github.wbteknoloji/netkac",
+"url": "https://netkac.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "laraplugins.io",
+"name": "io.laraplugins/mcp",
+"url": "https://laraplugins.io/mcp/plugins",
+"transport": "streamable-http",
+"status": "down",
+"why": "no initialize result"
+},
+{
+"app": "assignar.usefulapi.io",
+"name": "io.usefulapi/assignar",
+"url": "https://assignar.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sms-to.usefulapi.io",
+"name": "io.usefulapi/sms-to",
+"url": "https://sms-to.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "budowa-ai.pl",
+"name": "pl.budowa-ai/portal",
+"url": "https://budowa-ai.pl/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "torgiopen.ru",
+"name": "ru.torgiopen/auctions",
+"url": "https://torgiopen.ru/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/mcp-server",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "dutyoracle.com",
+"name": "com.dutyoracle/dutyoracle",
+"url": "https://dutyoracle.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "paperpeel.com",
+"name": "com.paperpeel/paperpeel",
+"url": "https://www.paperpeel.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "raploom.com",
+"name": "com.raploom/raploom",
+"url": "https://raploom.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "versyka.com",
+"name": "com.versyka/versyka",
+"url": "https://www.versyka.com/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/document-to-markdown",
+"url": "https://tanod.dev/mcp/document-to-markdown",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "a2a-cosmetics.ai",
+"name": "io.github.greencore-solutions/a2a-cosmetics",
+"url": "https://mcp.a2a-cosmetics.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "526"
+},
+{
+"app": "cockatoo.com.au",
+"name": "io.github.louisblythe/cockatoo",
+"url": "https://app.cockatoo.com.au/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "72-56-90-243.sslip.io",
+"name": "io.github.mrsergeiluzhnov/docparse",
+"url": "https://72-56-90-243.sslip.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "zboryx.com",
+"name": "io.github.zbooroll-droid/zboryx-services",
+"url": "https://zboryx.com/pub/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "kayako.usefulapi.io",
+"name": "io.usefulapi/kayako",
+"url": "https://kayako.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "rooflink.usefulapi.io",
+"name": "io.usefulapi/rooflink",
+"url": "https://rooflink.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "opengrape.org",
+"name": "org.opengrape/wine",
+"url": "https://opengrape.org/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "signalsprint-mqysbksh.manus.space",
+"name": "space.manus.signalsprint-mqysbksh/signal-sprint",
+"url": "https://signalsprint-mqysbksh.manus.space/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "rivioo.app",
+"name": "app.rivioo/rivioo",
+"url": "https://api.rivioo.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "app-promoters.m2agent.co",
+"name": "co.m2agent.app-promoters/offres",
+"url": "https://app-promoters.m2agent.co/mcp/offres",
+"transport": "streamable-http",
+"status": "down",
+"why": "308"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/social-creator-instagram-twitter-profile-mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/finance",
+"url": "https://tanod.dev/mcp/finance",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "uain.global",
+"name": "global.uain/network",
+"url": "https://uain.global/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "502"
+},
+{
+"app": "joe-you-know-crt-evaluation-mcp.hf.space",
+"name": "io.github.Joe-You-Know/constructive-runtime-evaluation",
+"url": "https://joe-you-know-crt-evaluation-mcp.hf.space/gradio_api/mcp/",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "excalidraw.holonlabs.io",
+"name": "io.github.holon-sh/excalidraw",
+"url": "https://excalidraw.holonlabs.io/mcp/excalidraw",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "xonta.ru",
+"name": "io.github.mrsergeiluzhnov/xonta-docs",
+"url": "https://mcp.xonta.ru/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "agent-market-lab-test.github-453.workers.dev",
+"name": "io.github.rorystandley/agent-market-lab-preflight-test",
+"url": "https://agent-market-lab-test.github-453.workers.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "aiformapi.com",
+"name": "io.github.sum-eet/aiformapi-fill",
+"url": "https://aiformapi.com/mcp/fill",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "twitterapi.io",
+"name": "io.twitterapi/mcp-server",
+"url": "https://mcp.twitterapi.io/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "academy-of-mine.usefulapi.io",
+"name": "io.usefulapi/academy-of-mine",
+"url": "https://academy-of-mine.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "holidaypitches.usefulapi.io",
+"name": "io.usefulapi/holidaypitches",
+"url": "https://holidaypitches.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "brain.embodier.ai",
+"name": "ai.embodier/embodier-rails",
+"url": "https://brain.embodier.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/social-video-transcript-search-tweets-mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "heycrm.com",
+"name": "com.heycrm/heycrm",
+"url": "https://heycrm.com/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "minradar.com",
+"name": "com.minradar/minradar",
+"url": "https://minradar.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/find",
+"url": "https://tanod.dev/mcp/find",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "padel.how",
+"name": "how.padel/racket-reviews",
+"url": "https://padel.how/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "merchant-scam-guard-mcp.vercel.app",
+"name": "io.github.RizkySugiharto/merchant-scam-guard-mcp",
+"url": "https://merchant-scam-guard-mcp.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "socialperks.app",
+"name": "io.github.benzatkulak-collab/socialperks",
+"url": "https://socialperks.app/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "buffaloprojects.com",
+"name": "io.github.rhinehart514/buffalo-projects",
+"url": "https://buffaloprojects.com/mcp?via=registry",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "twitterapi.io",
+"name": "io.twitterapi/twitter-x-search-tweets-followers",
+"url": "https://mcp.twitterapi.io/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "401k.loans",
+"name": "loans.401k/401k-loans",
+"url": "https://401k.loans/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "abrazivexpert.ru",
+"name": "ru.abrazivexpert/catalog",
+"url": "https://abrazivexpert.ru/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "dokivo.ru",
+"name": "ru.dokivo/document-tools",
+"url": "https://dokivo.ru/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/twitter-x-search-tweets-mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "graceroad-group.com",
+"name": "com.graceroad-group/graceroad",
+"url": "https://graceroad-group.com/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "hybridracedata.com",
+"name": "com.hybridracedata/hyrox",
+"url": "https://hybridracedata.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/gpu-prices",
+"url": "https://tanod.dev/mcp/gpu-prices",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "upc-barcode-spec-mcp.vercel.app",
+"name": "io.github.RizkySugiharto/upc-barcode-spec-mcp",
+"url": "https://upc-barcode-spec-mcp.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "payrail-radar.vercel.app",
+"name": "io.github.gewenbo01-debug/payrail-radar",
+"url": "https://payrail-radar.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "tokenmargin-radar.vercel.app",
+"name": "io.github.gewenbo01-debug/tokenmargin-radar",
+"url": "https://tokenmargin-radar.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "igneos.systems",
+"name": "io.github.requiredtruth/igneos-systems",
+"url": "https://igneos.systems/mcp.php",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "velven.ai",
+"name": "io.github.velvenai/velven",
+"url": "https://mcp.velven.ai/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "jesse-ai.onrender.com",
+"name": "io.github.wicced209/solva-agent-api-bridge",
+"url": "https://jesse-ai.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "prostoi.net",
+"name": "net.prostoi/vpn",
+"url": "https://mcp.prostoi.net/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "canaryseal.xyz",
+"name": "xyz.canaryseal/canaryseal",
+"url": "https://canaryseal.xyz/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "nordax.ai",
+"name": "ai.nordax/mcp",
+"url": "https://mcp.nordax.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "522"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/x-trending-topics-twitter-tweets-mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "solarimoney.com",
+"name": "com.solarimoney/solari",
+"url": "https://app.solarimoney.com/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "thebalancedinvestorclub.com",
+"name": "com.thebalancedinvestorclub/welcome",
+"url": "https://thebalancedinvestorclub.com/api/mcp/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "usanaru.com",
+"name": "com.usanaru/schools",
+"url": "https://usanaru.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/html-to-markdown",
+"url": "https://tanod.dev/mcp/html-to-markdown",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "topimones.lt",
+"name": "lt.topimones/registry",
+"url": "https://www.topimones.lt/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "agentanalytics.sh",
+"name": "sh.agentanalytics/agent-analytics-mcp",
+"url": "https://mcp.agentanalytics.sh/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "canaryseal.xyz",
+"name": "xyz.canaryseal/closedbook",
+"url": "https://canaryseal.xyz/closedbook/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "signalharness.ai",
+"name": "ai.signalharness/mcp",
+"url": "https://signalharness.ai/api/agent/services/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "launchshots.app",
+"name": "app.launchshots/launchshots",
+"url": "https://launchshots.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "wire.cash",
+"name": "cash.wire/wire-cash",
+"url": "https://wire.cash/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "cheapxapi.com",
+"name": "com.cheapxapi/x402-twitter-x-search-tweets-mcp",
+"url": "https://api.cheapxapi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "jobs.virtualassistantinternational.com",
+"name": "com.virtualassistantinternational/jobs",
+"url": "https://jobs.virtualassistantinternational.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "405"
+},
+{
+"app": "xiaodaox.com",
+"name": "com.xiaodaox/xiaodao",
+"url": "https://xiaodaox.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/images",
+"url": "https://tanod.dev/mcp/images",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "agentkey.waiwiser.com",
+"name": "io.github.edan-ais/agentkey",
+"url": "https://agentkey.waiwiser.com/api/agent-connectors/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "307"
+},
+{
+"app": "ai-agent-hub-1.onrender.com",
+"name": "io.github.justuncase1210-del/ai-agent-hub",
+"url": "https://ai-agent-hub-1.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "starswar.holosol.xyz",
+"name": "io.github.staccDOTsol/starswar-holosol",
+"url": "https://starswar.holosol.xyz/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "500"
+},
+{
+"app": "helpspot.usefulapi.io",
+"name": "io.usefulapi/helpspot",
+"url": "https://helpspot.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "agentexplorio.com",
+"name": "com.agentexplorio/agentexplorio",
+"url": "https://agentexplorio.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "500"
+},
+{
+"app": "coppoak.com",
+"name": "com.coppoak/canopy",
+"url": "https://mcp.coppoak.com/mcp/public",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "entitywitness.com",
+"name": "com.entitywitness/entitywitness",
+"url": "https://entitywitness.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/ml",
+"url": "https://tanod.dev/mcp/ml",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "raen-mcp-gateway.fly.dev",
+"name": "io.github.bshelby88/raen-mcp",
+"url": "https://raen-mcp-gateway.fly.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "x402-launch-kit-omega.vercel.app",
+"name": "io.github.gewenbo01-debug/x402-launch-kit",
+"url": "https://x402-launch-kit-omega.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "openeden-backend.onrender.com",
+"name": "io.github.justuncase1210-del/openeden",
+"url": "https://openeden-backend.onrender.com/sse",
+"transport": "sse",
+"status": "down",
+"why": "503"
+},
+{
+"app": "15five.usefulapi.io",
+"name": "io.usefulapi/15five",
+"url": "https://15five.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "badger-maps.usefulapi.io",
+"name": "io.usefulapi/badger-maps",
+"url": "https://badger-maps.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "solo.usefulapi.io",
+"name": "io.usefulapi/solo",
+"url": "https://solo.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "exoticcar.loans",
+"name": "loans.exoticcar/exoticcar-loans",
+"url": "https://exoticcar.loans/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/pdf-tables",
+"url": "https://tanod.dev/mcp/pdf-tables",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "adbull.dk",
+"name": "dk.adbull/adbull",
+"url": "https://adbull.dk/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "api.gewu-quote.workers.dev",
+"name": "io.github.Fnhiq23/gewu",
+"url": "https://api.gewu-quote.workers.dev/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "agentanalytics.sh",
+"name": "io.github.dannyshmueli/agent-analytics-mcp",
+"url": "https://mcp.agentanalytics.sh/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "stratly.us",
+"name": "us.stratly/townsquare",
+"url": "https://stratly.us/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "fluxiq.xyz",
+"name": "xyz.fluxiq/agent",
+"url": "https://fluxiq.xyz/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "unquant.ai",
+"name": "ai.unquant/unquant",
+"url": "https://unquant.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "airsurf.app",
+"name": "app.airsurf.agents/airsurf-post-purchase",
+"url": "https://airsurf.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/ai-seo-aeo-auditor",
+"url": "https://novalabs.bot.cd/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "statutewire.com",
+"name": "com.statutewire/psv",
+"url": "https://statutewire.com/mcp/public",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/pdf-to-word",
+"url": "https://tanod.dev/mcp/pdf-to-word",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "findmyzodiac.com",
+"name": "io.github.SirCharan/findmyzodiac",
+"url": "https://findmyzodiac.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "x402.pxbt.app",
+"name": "io.github.mytab0r/pxbt-x402",
+"url": "https://x402.pxbt.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "521"
+},
+{
+"app": "arbornote.usefulapi.io",
+"name": "io.usefulapi/arbornote",
+"url": "https://arbornote.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "benchling.usefulapi.io",
+"name": "io.usefulapi/benchling",
+"url": "https://benchling.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "connecty.nl",
+"name": "nl.connecty/connecty",
+"url": "https://connecty.nl/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "synther.studio",
+"name": "studio.synther/synther",
+"url": "https://synther.studio/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "405"
+},
+{
+"app": "synthesis.getstringer.app",
+"name": "app.getstringer/synthesizer",
+"url": "https://synthesis.getstringer.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/mcp-x402-agent-auditor",
+"url": "https://novalabs.bot.cd/mcp/agent-readiness",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "442ball.com",
+"name": "com.442ball/442ball",
+"url": "https://mcp.442ball.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "aiocompatible.com",
+"name": "com.aiocompatible/ai-readiness",
+"url": "https://www.aiocompatible.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "aisandboxenvironments.com",
+"name": "com.aisandboxenvironments/site",
+"url": "https://aisandboxenvironments.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "aitrainingjobslegit.com",
+"name": "com.aitrainingjobslegit/site",
+"url": "https://aitrainingjobslegit.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "datadealroom.com",
+"name": "com.datadealroom/site",
+"url": "https://datadealroom.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "goodhealthgeek.com",
+"name": "com.goodhealthgeek/agent-connect",
+"url": "https://goodhealthgeek.com/wp-json/ghg/v1/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "guitarfretwork.com",
+"name": "com.guitarfretwork/fretwork",
+"url": "https://mcp.guitarfretwork.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "hotelbonnenuit.com",
+"name": "com.hotelbonnenuit/hotel-bonne-nuit",
+"url": "https://hotelbonnenuit.com/wp-json/bonnenuit/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "knownvehicle.com",
+"name": "com.knownvehicle/site",
+"url": "https://knownvehicle.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "languagedatalicensing.com",
+"name": "com.languagedatalicensing/site",
+"url": "https://languagedatalicensing.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "observerflow.com",
+"name": "com.observerflow/sam-board",
+"url": "https://mcp.observerflow.com/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "onedollarlogomaker.com",
+"name": "com.onedollarlogomaker/logo-maker",
+"url": "https://onedollarlogomaker.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "perdiemo.com",
+"name": "com.perdiemo/site",
+"url": "https://perdiemo.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "programme-tv-noel.com",
+"name": "com.programme-tv-noel/telefilms",
+"url": "https://www.programme-tv-noel.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "rangeful.com",
+"name": "com.rangeful/shop",
+"url": "https://rangeful.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "recallvia.com",
+"name": "com.recallvia/site",
+"url": "https://recallvia.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellengineeringdrawingstoai.com",
+"name": "com.sellengineeringdrawingstoai/site",
+"url": "https://sellengineeringdrawingstoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellgeneralcontractordatatoai.com",
+"name": "com.sellgeneralcontractordatatoai/site",
+"url": "https://sellgeneralcontractordatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellknowledgebasetoai.com",
+"name": "com.sellknowledgebasetoai/site",
+"url": "https://sellknowledgebasetoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellmortgagedatatoai.com",
+"name": "com.sellmortgagedatatoai/site",
+"url": "https://sellmortgagedatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellplumbingdatatoai.com",
+"name": "com.sellplumbingdatatoai/site",
+"url": "https://sellplumbingdatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellsemiconductordatatoai.com",
+"name": "com.sellsemiconductordatatoai/site",
+"url": "https://sellsemiconductordatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sourcerdesk.com",
+"name": "com.sourcerdesk/sourcers-desk",
+"url": "https://sourcerdesk.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "takehomecompass.com",
+"name": "com.takehomecompass/site",
+"url": "https://takehomecompass.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "topcoatly.com",
+"name": "com.topcoatly/site",
+"url": "https://topcoatly.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/tanod",
+"url": "https://tanod.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "relevedecompte.fr",
+"name": "fr.relevedecompte/comparatifs",
+"url": "https://relevedecompte.fr/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "cetech.ai",
+"name": "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/trust",
+"url": "https://cetech.ai/trust/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "x402.ailabra.org",
+"name": "io.github.JSJFIN/agent-profit-ledger",
+"url": "https://x402.ailabra.org/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "homesloancalculator.in",
+"name": "io.github.SirCharan/homes-loan-calculator",
+"url": "https://homesloancalculator.in/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "refpro.ai",
+"name": "io.github.rickytrinidad/refpro-mcp",
+"url": "https://mcp.refpro.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "playbooks.managedcloudvps.com",
+"name": "io.github.sourabhjagga/marketing-playbooks",
+"url": "https://playbooks.managedcloudvps.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "mirror-eye.mirroreye-company.workers.dev",
+"name": "io.sslip.199-204-26-49/mirror-eye",
+"url": "https://mirror-eye.mirroreye-company.workers.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "hypestudio.org",
+"name": "org.hypestudio/website",
+"url": "https://mcp.hypestudio.org/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "dziennikfirm.pl",
+"name": "pl.dziennikfirm/krs",
+"url": "https://dziennikfirm.pl/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "core.unhandled.space",
+"name": "space.unhandled/core",
+"url": "https://core.unhandled.space/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "docverify.tech",
+"name": "tech.docverify/docverify",
+"url": "https://docverify.tech/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/n8n-workflow-handoff-auditor",
+"url": "https://novalabs.bot.cd/mcp/n8n",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "agentcartfix.com",
+"name": "com.agentcartfix/agentcartfix",
+"url": "https://agentcartfix.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "compatsy.com",
+"name": "com.compatsy/3d-printing",
+"url": "https://compatsy.com/3d-printing/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "pollenstack.com",
+"name": "com.pollenstack/pollenstack",
+"url": "https://pollenstack.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/text",
+"url": "https://tanod.dev/mcp/text",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "pacta.wtf",
+"name": "io.github.Fractal-Neurons/pacta",
+"url": "https://api.pacta.wtf/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "ipoallotmentcheck.com",
+"name": "io.github.SirCharan/ipoallotment",
+"url": "https://ipoallotmentcheck.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "hiboutik.usefulapi.io",
+"name": "io.usefulapi/hiboutik",
+"url": "https://hiboutik.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "incidentio.usefulapi.io",
+"name": "io.usefulapi/incidentio",
+"url": "https://incidentio.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "reftab.usefulapi.io",
+"name": "io.usefulapi/reftab",
+"url": "https://reftab.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "my.bookmax.net",
+"name": "net.bookmax/bookmax",
+"url": "https://my.bookmax.net/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "darioa.nl",
+"name": "nl.darioa/webdev",
+"url": "https://www.darioa.nl/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "308"
+},
+{
+"app": "getwetware.xyz",
+"name": "xyz.getwetware/print",
+"url": "https://getwetware.xyz/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "novalabs.bot.cd",
+"name": "cd.bot.novalabs/solana-token-risk-auditor",
+"url": "https://novalabs.bot.cd/mcp/solana",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "coverfix.agentcartfix.com",
+"name": "com.agentcartfix/kdp-cover-preflight",
+"url": "https://coverfix.agentcartfix.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "ariberi.com",
+"name": "com.ariberi/freight",
+"url": "https://ariberi.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "compatsy.com",
+"name": "com.compatsy/home-espresso",
+"url": "https://compatsy.com/home-espresso/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "goodrecmovies.com",
+"name": "com.goodrecmovies/mcp",
+"url": "https://goodrecmovies.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "502"
+},
+{
+"app": "aileaders.community",
+"name": "community.aileaders/docs",
+"url": "https://aileaders.community/api/mcp/docs",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "x402-accelerometer-feed.fly.dev",
+"name": "dev.fly.x402-accelerometer-feed/tokenized-stocks-agent-data",
+"url": "https://x402-accelerometer-feed.fly.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/util",
+"url": "https://tanod.dev/mcp/util",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "studentloan.help",
+"name": "help.studentloan/studentloan-help",
+"url": "https://studentloan.help/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "luckyvehiclenumber.com",
+"name": "io.github.SirCharan/luckyvehiclenumber",
+"url": "https://luckyvehiclenumber.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "pridefly.com",
+"name": "io.github.ownizo/pridefly",
+"url": "https://pridefly.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "increase.usefulapi.io",
+"name": "io.usefulapi/increase",
+"url": "https://increase.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "listen-notes.usefulapi.io",
+"name": "io.usefulapi/listen-notes",
+"url": "https://listen-notes.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "waiverfile.usefulapi.io",
+"name": "io.usefulapi/waiverfile",
+"url": "https://waiverfile.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "getwetware.xyz",
+"name": "xyz.getwetware/syd",
+"url": "https://getwetware.xyz/syd/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "retailbeautyfetch.ai",
+"name": "ai.retailbeautyfetch/retailbeautyfetch",
+"url": "https://mcp.retailbeautyfetch.ai/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "526"
+},
+{
+"app": "pixelitconsultants.com.au",
+"name": "au.com.pixelitconsultants/agent-tools",
+"url": "https://pixelitconsultants.com.au/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "replay.agentcartfix.com",
+"name": "com.agentcartfix/mcp-breaking-change-replay",
+"url": "https://replay.agentcartfix.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "allacontigo.com",
+"name": "com.allacontigo/allacontigo",
+"url": "https://allacontigo.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "405"
+},
+{
+"app": "chessonomy.com",
+"name": "com.chessonomy/chessonomy",
+"url": "https://www.chessonomy.com/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "citevana.com",
+"name": "com.citevana/mcp",
+"url": "https://citevana.com/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "data-slconsulting.com",
+"name": "com.data-slconsulting/site",
+"url": "https://data-slconsulting.com/api/mcp-server",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "fareeagle.com",
+"name": "com.fareeagle/travel",
+"url": "https://www.fareeagle.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "sellaccountancydatatoai.com",
+"name": "com.sellaccountancydatatoai/site",
+"url": "https://sellaccountancydatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellcasefilestoai.com",
+"name": "com.sellcasefilestoai/site",
+"url": "https://sellcasefilestoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "selllegalprecedentstoai.com",
+"name": "com.selllegalprecedentstoai/site",
+"url": "https://selllegalprecedentstoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellprocessdatatoai.com",
+"name": "com.sellprocessdatatoai/site",
+"url": "https://sellprocessdatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellsolardatatoai.com",
+"name": "com.sellsolardatatoai/site",
+"url": "https://sellsolardatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "sellvideoproductiondatatoai.com",
+"name": "com.sellvideoproductiondatatoai/site",
+"url": "https://sellvideoproductiondatatoai.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "serverroam.com",
+"name": "com.serverroam/serverroam",
+"url": "https://serverroam.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "startbuildlaunch.com",
+"name": "com.startbuildlaunch/product-brief",
+"url": "https://www.startbuildlaunch.com/mcp/brief/",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "thestackunderflow.com",
+"name": "com.thestackunderflow/datum-property",
+"url": "https://mcp.thestackunderflow.com/mcp/property",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "tjaz.com",
+"name": "com.tjaz/quiz",
+"url": "https://tjaz.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "mcpnear.com",
+"name": "com.voicedispatcher/mcp-near-me",
+"url": "https://mcpnear.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "synaptic.websterberrymarketing.com",
+"name": "com.websterberrymarketing.synaptic/data-agents",
+"url": "https://synaptic.websterberrymarketing.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "aileaders.community",
+"name": "community.aileaders/mcp",
+"url": "https://aileaders.community/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "rauhnaechte-ritual.de",
+"name": "de.rauhnaechte-ritual/rauhnacht-orakel",
+"url": "https://rauhnaechte-ritual.de/mcp?src=mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/web",
+"url": "https://tanod.dev/mcp/web",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "theflamesgame.com",
+"name": "io.github.SirCharan/theflamesgame",
+"url": "https://theflamesgame.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "gpuvec.com",
+"name": "io.github.abdelkareemkobo/gpuvec",
+"url": "https://gpuvec.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "atlasweb.pro",
+"name": "io.github.alexhsm/atlasweb-website-project-advisor",
+"url": "https://mcp.atlasweb.pro/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "wealthville.net",
+"name": "io.github.amitesh-m/wealthville",
+"url": "https://wealthville.net/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "x402atlas.xyz",
+"name": "io.github.idev9101-max/atlasdata-agent-tools",
+"url": "https://x402atlas.xyz/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "the-source.dev",
+"name": "io.github.keithdealwis-ui/the-source",
+"url": "https://mcp.the-source.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "vimuse.app",
+"name": "io.github.phamminhtai110-cloud/vimuse",
+"url": "https://vimuse.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "plugbase.co.uk",
+"name": "io.github.plugbase-data/plugbase-mcp",
+"url": "https://plugbase.co.uk/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "apex-db.org",
+"name": "io.github.vanja-ivancevic/apex-db",
+"url": "https://mcp.apex-db.org/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "kashif.bottletech.net",
+"name": "net.bottletech.kashif/audit",
+"url": "https://kashif.bottletech.net/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "pure.report",
+"name": "report.pure/news",
+"url": "https://pure.report/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "love-campus-sales-agent.the-love-cam-1555.chatgpt.site",
+"name": "site.chatgpt.the-love-cam-1555.love-campus-sales-agent/commerce-agent",
+"url": "https://love-campus-sales-agent.the-love-cam-1555.chatgpt.site/agent/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "filtersolutions.co.uk",
+"name": "uk.co.filtersolutions/public-content",
+"url": "https://www.filtersolutions.co.uk/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "comepass.xyz",
+"name": "xyz.comepass/comepass-korea-proxy",
+"url": "https://comepass.xyz/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "flashift.app",
+"name": "app.flashift/mcp-server",
+"url": "https://mcp.flashift.app/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "homecalc.ca",
+"name": "ca.homecalc/calculators",
+"url": "https://homecalc.ca/api/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "500"
+},
+{
+"app": "garminmcp.com",
+"name": "com.garminmcp/garmin",
+"url": "https://garminmcp.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "tradealmanac.com",
+"name": "com.tradealmanac/mcp-server",
+"url": "https://tradealmanac.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/web-search",
+"url": "https://tanod.dev/mcp/web-search",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "agent-watch-api-production.up.railway.app",
+"name": "io.github.entradox/agent-watch",
+"url": "https://agent-watch-api-production.up.railway.app/mcp/",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "patinadata.xyz",
+"name": "io.github.ramakrishnanhulk20/patina",
+"url": "https://patinadata.xyz/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "recallradar.dev",
+"name": "io.github.vanja-ivancevic/recallradar",
+"url": "https://api.recallradar.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "apicbase.usefulapi.io",
+"name": "io.usefulapi/apicbase",
+"url": "https://apicbase.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "bind-erp.usefulapi.io",
+"name": "io.usefulapi/bind-erp",
+"url": "https://bind-erp.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "ticket-tailor.usefulapi.io",
+"name": "io.usefulapi/ticket-tailor",
+"url": "https://ticket-tailor.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "stockmarket.loans",
+"name": "loans.stockmarket/stockmarket-loans",
+"url": "https://stockmarket.loans/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "xonta.ru",
+"name": "ru.xonta/customs",
+"url": "https://mcp.xonta.ru/customs/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "aipozi.com",
+"name": "com.aipozi/aipozi",
+"url": "https://aipozi.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "inspectagents.com",
+"name": "com.inspectagents/docs",
+"url": "https://inspectagents.com/api/mcp/docs/",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/agents",
+"url": "https://tanod.dev/mcp/agents",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/x402-check",
+"url": "https://tanod.dev/mcp/x402-check",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "qhands-api.onrender.com",
+"name": "io.github.goat-dev8/qhands",
+"url": "https://qhands-api.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "email-preflight-mcp.onrender.com",
+"name": "io.github.tasuyoapp-ctrl/email-preflight",
+"url": "https://email-preflight-mcp.onrender.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "rxatlas.dev",
+"name": "io.github.vanja-ivancevic/rxatlas",
+"url": "https://api.rxatlas.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "postandshare.net",
+"name": "net.postandshare/nigerian-reference-data",
+"url": "https://api.postandshare.net/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "xonta.ru",
+"name": "ru.xonta/max",
+"url": "https://mcp.xonta.ru/max/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "x402.quantumatlas.xyz",
+"name": "xyz.quantumatlas/ucp-shopping-hub",
+"url": "https://x402.quantumatlas.xyz/ucp/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "criptonoticias.com.br",
+"name": "br.com.criptonoticias/noticias",
+"url": "https://www.criptonoticias.com.br/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "appside.build",
+"name": "build.appside/mcp",
+"url": "https://appside.build/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "infosecjobboard.com",
+"name": "com.infosecjobboard/jobs",
+"url": "https://www.infosecjobboard.com/api/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "inspectagents.com",
+"name": "com.inspectagents/failures",
+"url": "https://inspectagents.com/api/mcp/",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "moaibuy.com",
+"name": "com.moaibuy/moa",
+"url": "https://moaibuy.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "TimeoutError"
+},
+{
+"app": "beforebuild.dev",
+"name": "dev.beforebuild/before-build",
+"url": "https://beforebuild.dev/api/check",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/bank-statement",
+"url": "https://tanod.dev/mcp/bank-statement",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "sparkflights.com",
+"name": "io.github.Sparkflights-com/sparkflights",
+"url": "https://www.sparkflights.com/mcp/search",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "cited-api-production.up.railway.app",
+"name": "io.github.entradox/cited-visibility-scanner",
+"url": "https://cited-api-production.up.railway.app/mcp/",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "singphoto.com",
+"name": "io.github.iyuyoung/singphoto",
+"url": "https://singphoto.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "403"
+},
+{
+"app": "audit.leefast.com",
+"name": "io.github.leefast-ai/audit",
+"url": "https://audit.leefast.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "no initialize result"
+},
+{
+"app": "mdexa.com",
+"name": "io.github.mdexa-ai/mdexa",
+"url": "https://mcp.mdexa.com/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "401"
+},
+{
+"app": "pramana.ailegal.legal",
+"name": "io.github.mrpkk/pramana",
+"url": "https://pramana.ailegal.legal/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "502"
+},
+{
+"app": "realestate-mcp.jp",
+"name": "io.github.sugukurukabe/japan-real-estate-intel-mcp",
+"url": "https://realestate-mcp.jp/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "montonio.usefulapi.io",
+"name": "io.usefulapi/montonio",
+"url": "https://montonio.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "postandshare.net",
+"name": "net.postandshare/solana-token-launch",
+"url": "https://api.postandshare.net/mcp/solana",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "emm.sa",
+"name": "sa.emm/mcp",
+"url": "https://mcp.emm.sa/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "530"
+},
+{
+"app": "x402.quantumatlas.xyz",
+"name": "xyz.quantumatlas/x402-payment-hub",
+"url": "https://x402.quantumatlas.xyz/personal/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "vtctaxi.be",
+"name": "be.vtctaxi/taxi-fares",
+"url": "https://www.vtctaxi.be/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "agoraverify.com",
+"name": "com.agoraverify/agora-omega",
+"url": "https://agoraverify.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "infrarabbit.com",
+"name": "com.infrarabbit/data",
+"url": "https://infrarabbit.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "moneypeel.com",
+"name": "com.moneypeel/reports",
+"url": "https://moneypeel.com/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "503"
+},
+{
+"app": "tanod.dev",
+"name": "dev.tanod/chain",
+"url": "https://tanod.dev/mcp/chain",
+"transport": "streamable-http",
+"status": "down",
+"why": "523"
+},
+{
+"app": "perimeter-watch-api-production.up.railway.app",
+"name": "io.github.entradox/perimeter-watch-scanner",
+"url": "https://perimeter-watch-api-production.up.railway.app/mcp/",
+"transport": "streamable-http",
+"status": "down",
+"why": "404"
+},
+{
+"app": "mcp-shield-x402.vercel.app",
+"name": "io.github.gewenbo01-debug/mcp-shield-x402",
+"url": "https://mcp-shield-x402.vercel.app/mcp",
+"transport": "streamable-http",
+"status": "auth",
+"why": "402"
+},
+{
+"app": "twitterapi.io",
+"name": "io.github.kaitoInfra/twitterapi-io-mcp-server",
+"url": "https://mcp.twitterapi.io/v1/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+},
+{
+"app": "raen-mcp-gateway.fly.dev",
+"name": "io.royalruby/raen-mcp-gateway",
+"url": "https://raen-mcp-gateway.fly.dev/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "URLError"
+},
+{
+"app": "gumlet.usefulapi.io",
+"name": "io.usefulapi/gumlet",
+"url": "https://gumlet.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "hobex.usefulapi.io",
+"name": "io.usefulapi/hobex",
+"url": "https://hobex.usefulapi.io/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "429"
+},
+{
+"app": "yacht.loans",
+"name": "loans.yacht/yacht-loans",
+"url": "https://yacht.loans/mcp",
+"transport": "streamable-http",
+"status": "down",
+"why": "410"
+}
+]

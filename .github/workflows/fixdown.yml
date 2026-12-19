@@ -1,0 +1,13 @@
+name: fixdown
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node frame-scan/fixdown.mjs frame-scan/red_servers.json frame-scan/fixdown_result.json
+      - uses: actions/upload-artifact@v4
+        with: { name: fixdown, path: frame-scan/fixdown_result.json }
