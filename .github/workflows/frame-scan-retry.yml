@@ -1,0 +1,14 @@
+name: frame-scan-retry
+on: workflow_dispatch
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node frame-scan/scan.mjs frame-scan/retry.tsv frame-scan/retry_result.tsv
+        env: { TMO: '20000', PAR: '24', RETRY: '1' }
+      - uses: actions/upload-artifact@v4
+        with: { name: frame-scan-retry, path: frame-scan/retry_result.tsv }
