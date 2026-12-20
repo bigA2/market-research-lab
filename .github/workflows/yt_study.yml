@@ -1,6 +1,8 @@
 name: yt_study
 # Free study job: public YouTube transcripts only (no video, no AI, no keys). Summaries are made later on the laptop.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs: { script: { description: script, default: fetch.py } }
 permissions: {}
 jobs:
   fetch:
@@ -11,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install -q yt-dlp
-      - run: cd yt_study && python fetch.py
+      - run: cd yt_study && python ${{ inputs.script || 'fetch.py' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: yt-study, path: yt_study/out, retention-days: 7 }
