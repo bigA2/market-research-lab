@@ -1,0 +1,37 @@
+name: wfcollect
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { src: n8n_templates, shards: 4, shard: 0 }
+          - { src: n8n_templates, shards: 4, shard: 1 }
+          - { src: n8n_templates, shards: 4, shard: 2 }
+          - { src: n8n_templates, shards: 4, shard: 3 }
+          - { src: n8n_nodes, shards: 1, shard: 0 }
+          - { src: pipedream, shards: 1, shard: 0 }
+          - { src: activepieces, shards: 1, shard: 0 }
+          - { src: zapier, shards: 6, shard: 0 }
+          - { src: zapier, shards: 6, shard: 1 }
+          - { src: zapier, shards: 6, shard: 2 }
+          - { src: zapier, shards: 6, shard: 3 }
+          - { src: zapier, shards: 6, shard: 4 }
+          - { src: zapier, shards: 6, shard: 5 }
+          - { src: make, shards: 3, shard: 0 }
+          - { src: make, shards: 3, shard: 1 }
+          - { src: make, shards: 3, shard: 2 }
+          - { src: hn, shards: 2, shard: 0 }
+          - { src: hn, shards: 2, shard: 1 }
+          - { src: gh_workflows, shards: 2, shard: 0 }
+          - { src: gh_workflows, shards: 2, shard: 1 }
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd wfcollect && python3 collect.py ${{ matrix.src }} ${{ matrix.shard }} ${{ matrix.shards }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'wf-${{ matrix.src }}-${{ matrix.shard }}', path: wfcollect/out/, retention-days: 7 }
