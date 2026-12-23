@@ -1,10 +1,11 @@
+import sys, re, json
+sys.argv = ['x', 'n8n_templates', '0', '1']
+import urllib.robotparser
+rp = urllib.robotparser.RobotFileParser(); rp.set_url('https://api.n8n.io/robots.txt'); rp.read()
+print('n8n robots can_fetch', rp.can_fetch('Mozilla/5.0 (compatible; open-research-bot/1.0)', 'https://api.n8n.io/api/templates/search?page=1&rows=100'))
 import urllib.request, gzip
-UA = 'Mozilla/5.0 (compatible; open-research-bot/1.0; +https://github.com/bigA2/market-research-lab)'
-for u in ['https://api.n8n.io/api/templates/search?page=1&rows=5', 'https://api.n8n.io/templates/search?page=1&rows=5', 'https://n8n.io/robots.txt',
-          'https://zapier.com/robots.txt', 'https://zapier.com/sitemap.xml', 'https://zapier.com/apps', 'https://zapier.com/api/v4/apps/?limit=5',
-          'https://www.make.com/robots.txt', 'https://www.make.com/sitemap.xml', 'https://www.make.com/en/integrations']:
-    try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'}), timeout=25); b = r.read()
-        if r.headers.get('Content-Encoding') == 'gzip': b = gzip.decompress(b)
-        print('OK', r.status, u, len(b), b[:300].decode('utf-8', 'replace').replace('\n', ' '))
-    except Exception as e: print('ERR', u, str(e)[:120])
+def g(u):
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (compatible; open-research-bot/1.0)', 'Accept-Encoding': 'gzip'}), timeout=25); b = r.read()
+    return (gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b).decode('utf-8', 'replace')
+j = json.loads(g('https://api.n8n.io/api/templates/search?page=2&rows=100')); print('n8n page2', len(j.get('workflows') or []), list(j.keys()))
+x = g('https://www.make.com/sitemap.xml'); locs = re.findall(r'<loc>([^<]+)</loc>', x); print('make locs', len(locs), locs[:5], [l for l in locs if 'integr' in l][:5])
