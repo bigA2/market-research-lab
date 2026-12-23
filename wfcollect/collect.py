@@ -117,6 +117,10 @@ elif src in ('make_old',):   # public app directory pages (robots.txt respected,
 elif src == 'make':   # Make blocks bots on app pages (403): only the public sitemap list of its integrations
     if shard == 0:
         for u in sorted(set(sitemap_urls('https://www.make.com/sitemap.xml', r'/integrations/[^/]+/?$'))): put({'tool': 'make', 'kind': 'app_url', 'url': u})
+elif src == 'n8n_site':   # api.n8n.io disallows bots in robots.txt -> only n8n.io's public sitemap (template names + integration list)
+    for u in sorted(set(sitemap_urls('https://n8n.io/sitemap_index.xml', r'n8n\.io/(workflows/\d+[^/]*|integrations/[^/]+)/?$'))):
+        m = re.search(r'/workflows/(\d+)-?([^/]*)', u)
+        put({'tool': 'n8n', 'kind': 'template_url' if m else 'integration_url', 'url': u, 'id': m.group(1) if m else None, 'name': (m.group(2) if m else u.rstrip('/').split('/')[-1]).replace('-', ' ')})
 elif src == 'hn':   # public talk about how people use workflow tools (HN Algolia API)
     qs = ['zapier', 'n8n', 'make.com automation', 'pipedream', 'workflow automation', 'automate my business', 'no-code automation', 'ai agent workflow', 'zapier alternative', 'integromat']
     for i, q in enumerate(qs):
