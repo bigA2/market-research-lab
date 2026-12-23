@@ -55,7 +55,7 @@ def late(): return time.time() - t0 > LIMIT
 if src == 'n8n_templates':   # public template API: name, description, nodes, views (= real usage signal)
     p = 1 + shard
     while not late():
-        j = get(f'https://api.n8n.io/api/templates/search?page={p}&rows=100&sort=createdAt', js=True)
+        j = get(f'https://api.n8n.io/api/templates/search?page={p}&rows=100', js=True)
         ws = (j or {}).get('workflows') or []
         if not ws: break
         for w in ws:
@@ -89,7 +89,18 @@ elif src == 'activepieces':
         for m in re.finditer(r'create(Action|Trigger)\(\s*\{(.{0,1500}?)\}', s, re.S):
             b = m.group(2); g = lambda k: (re.search(k + r'\s*:\s*[\'"`]([^\'"`]{1,500})', b) or [None, None])[1]
             put({'tool': 'activepieces', 'kind': m.group(1).lower(), 'app': f.replace('\\', '/').split('/community/')[1].split('/')[0], 'name': g('name'), 'title': g('displayName'), 'desc': g('description')})
-elif src in ('zapier', 'make'):   # public app directory pages (robots.txt respected, polite)
+elif src == 'zapier':   # Zapier's public app directory API (robots allows it): every app, its description, categories, popularity
+    off = shard * 100
+    while not late():
+        j = get(f'https://zapier.com/api/v4/apps/?limit=100&offset={off}', js=True)
+        rs = (j or {}).get('results') or []
+        if not rs: break
+        for a in rs:
+            put({'tool': 'zapier', 'kind': 'app', 'slug': a.get('slug'), 'name': a.get('title') or a.get('name'), 'desc': a.get('description'),
+                 'categories': [c.get('title') for c in a.get('categories') or []], 'age_days': a.get('age_in_days'), 'zap_usage': a.get('zap_usage_count'),
+                 'popularity': a.get('popularity'), 'premium': a.get('is_premium'), 'raw_keys': sorted(a.keys())[:60] if off == shard * 100 else None})
+        off += shards * 100; time.sleep(0.6)
+elif src in ('make_old',):   # public app directory pages (robots.txt respected, polite)
     sm = {'zapier': ('https://zapier.com/sitemap.xml', r'zapier\.com/apps/[^/]+/integrations/?$'),
           'make': ('https://www.make.com/sitemap.xml', r'make\.com/en/integrations/[^/]+/?$')}[src]
     urls = sorted(set(sitemap_urls(*sm)))
@@ -103,6 +114,9 @@ elif src in ('zapier', 'make'):   # public app directory pages (robots.txt respe
         put({'tool': src, 'kind': 'app_page', 'url': u, 'title': meta(h, 'og:title') or (re.search(r'<title>(.*?)</title>', h, re.S) or [None, ''])[1].strip(),
              'desc': meta(h, 'description'), 'text': t[:6000]})
         time.sleep(1.2)
+elif src == 'make':   # Make blocks bots on app pages (403): only the public sitemap list of its integrations
+    if shard == 0:
+        for u in sorted(set(sitemap_urls('https://www.make.com/sitemap.xml', r'/integrations/[^/]+/?$'))): put({'tool': 'make', 'kind': 'app_url', 'url': u})
 elif src == 'hn':   # public talk about how people use workflow tools (HN Algolia API)
     qs = ['zapier', 'n8n', 'make.com automation', 'pipedream', 'workflow automation', 'automate my business', 'no-code automation', 'ai agent workflow', 'zapier alternative', 'integromat']
     for i, q in enumerate(qs):
@@ -120,7 +134,8 @@ elif src == 'gh_workflows':   # public n8n workflow collections on GitHub (real 
     repos = ['Zie619/n8n-workflows', 'enescingoz/awesome-n8n-templates']
     r = repos[shard % len(repos)] if shard < len(repos) else None
     if r:
-        d = clone(r, ['/'])
+        d = r.split('/')[-1]
+        if not os.path.isdir(d): subprocess.run(['git', 'clone', '--depth', '1', f'https://github.com/{r}.git', d], check=True)
         for root, _, fs in os.walk(d):
             for f in fs:
                 if not f.endswith('.json') or late(): continue

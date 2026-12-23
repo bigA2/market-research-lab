@@ -14,9 +14,6 @@ jobs:
           - { src: n8n_templates, shards: 4, shard: 1 }
           - { src: n8n_templates, shards: 4, shard: 2 }
           - { src: n8n_templates, shards: 4, shard: 3 }
-          - { src: n8n_nodes, shards: 1, shard: 0 }
-          - { src: pipedream, shards: 1, shard: 0 }
-          - { src: activepieces, shards: 1, shard: 0 }
           - { src: zapier, shards: 6, shard: 0 }
           - { src: zapier, shards: 6, shard: 1 }
           - { src: zapier, shards: 6, shard: 2 }
@@ -26,8 +23,6 @@ jobs:
           - { src: make, shards: 3, shard: 0 }
           - { src: make, shards: 3, shard: 1 }
           - { src: make, shards: 3, shard: 2 }
-          - { src: hn, shards: 2, shard: 0 }
-          - { src: hn, shards: 2, shard: 1 }
           - { src: gh_workflows, shards: 2, shard: 0 }
           - { src: gh_workflows, shards: 2, shard: 1 }
     steps:
