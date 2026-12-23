@@ -121,6 +121,25 @@ elif src == 'n8n_site':   # api.n8n.io disallows bots in robots.txt -> only n8n.
     for u in sorted(set(sitemap_urls('https://n8n.io/sitemap_index.xml', r'n8n\.io/(workflows/\d+[^/]*|integrations/[^/]+)/?$'))):
         m = re.search(r'/workflows/(\d+)-?([^/]*)', u)
         put({'tool': 'n8n', 'kind': 'template_url' if m else 'integration_url', 'url': u, 'id': m.group(1) if m else None, 'name': (m.group(2) if m else u.rstrip('/').split('/')[-1]).replace('-', ' ')})
+elif src == 'n8n_pages':   # n8n.io public template pages (robots.txt allows n8n.io; api.n8n.io is the part that says no)
+    x = get('https://n8n.io/sitemap-workflows.xml') or ''
+    urls = sorted(set(re.findall(r'<loc>([^<]+/workflows/\d+[^<]*)</loc>', x)))
+    if shard == 0: put({'tool': 'n8n', 'kind': 'template_count', 'n': len(urls)})
+    for i, u in enumerate(urls):
+        if late(): break
+        if not mine(i): continue
+        h = get(u, tries=2)
+        if not h: continue
+        nd = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S); data = {}
+        if nd:
+            try: data = json.loads(nd.group(1))
+            except Exception: data = {}
+        js = json.dumps(data)[:200000]
+        nodes = sorted(set(re.findall(r'"displayName":\s*"([^"]{2,60})"', js)))[:40]
+        views = re.findall(r'"totalViews":\s*(\d+)', js)
+        put({'tool': 'n8n', 'kind': 'template', 'url': u, 'title': meta(h, 'og:title'), 'desc': meta(h, 'description') or meta(h, 'og:description'),
+             'apps': nodes, 'views': int(views[0]) if views else None, 'text': text_of(h)[:3000]})
+        time.sleep(1.4)
 elif src == 'hn':   # public talk about how people use workflow tools (HN Algolia API)
     qs = ['zapier', 'n8n', 'make.com automation', 'pipedream', 'workflow automation', 'automate my business', 'no-code automation', 'ai agent workflow', 'zapier alternative', 'integromat']
     for i, q in enumerate(qs):
