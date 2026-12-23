@@ -12,7 +12,12 @@ def allowed(u):
     h = urllib.parse.urlsplit(u); base = f'{h.scheme}://{h.netloc}'
     if base not in _rp:
         rp = urllib.robotparser.RobotFileParser(); rp.set_url(base + '/robots.txt')
-        try: rp.read()
+        try:   # read robots.txt with OUR user agent (the default Python agent gets 403 -> robotparser wrongly blocks everything)
+            r = urllib.request.urlopen(urllib.request.Request(base + '/robots.txt', headers={'User-Agent': UA}), timeout=20)
+            rp.parse(r.read().decode('utf-8', 'replace').splitlines())
+        except urllib.error.HTTPError as e:
+            rp = None if e.code >= 400 and e.code != 401 and e.code != 403 else rp
+            if rp is not None: rp.disallow_all = True
         except Exception: rp = None
         _rp[base] = rp
     return _rp[base] is None or _rp[base].can_fetch(UA, u)
